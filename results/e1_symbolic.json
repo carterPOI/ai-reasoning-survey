@@ -1,0 +1,195 @@
+{
+  "summary": {
+    "complete": 20,
+    "missing": 12,
+    "n": 20,
+    "steps": [
+      2,
+      3,
+      4,
+      2,
+      3,
+      4,
+      2,
+      3,
+      4,
+      2,
+      3,
+      4,
+      2,
+      3,
+      4,
+      2,
+      3,
+      4,
+      2,
+      3
+    ],
+    "acc_complete": 1.0,
+    "acc_missing": 0.6,
+    "avg_steps": 2.95,
+    "note": "符号推理准确率 100%，但完全依赖人工给出的规则；规则缺失 30% 即掉点"
+  },
+  "detail": [
+    {
+      "id": 0,
+      "answer": "是",
+      "pred": "是",
+      "ok": true,
+      "ok_missing": true,
+      "steps": 2
+    },
+    {
+      "id": 1,
+      "answer": "否",
+      "pred": "否",
+      "ok": true,
+      "ok_missing": true,
+      "steps": 3
+    },
+    {
+      "id": 2,
+      "answer": "是",
+      "pred": "是",
+      "ok": true,
+      "ok_missing": false,
+      "steps": 4
+    },
+    {
+      "id": 3,
+      "answer": "否",
+      "pred": "否",
+      "ok": true,
+      "ok_missing": true,
+      "steps": 2
+    },
+    {
+      "id": 4,
+      "answer": "是",
+      "pred": "是",
+      "ok": true,
+      "ok_missing": false,
+      "steps": 3
+    },
+    {
+      "id": 5,
+      "answer": "否",
+      "pred": "否",
+      "ok": true,
+      "ok_missing": true,
+      "steps": 4
+    },
+    {
+      "id": 6,
+      "answer": "是",
+      "pred": "是",
+      "ok": true,
+      "ok_missing": false,
+      "steps": 2
+    },
+    {
+      "id": 7,
+      "answer": "否",
+      "pred": "否",
+      "ok": true,
+      "ok_missing": true,
+      "steps": 3
+    },
+    {
+      "id": 8,
+      "answer": "是",
+      "pred": "是",
+      "ok": true,
+      "ok_missing": false,
+      "steps": 4
+    },
+    {
+      "id": 9,
+      "answer": "否",
+      "pred": "否",
+      "ok": true,
+      "ok_missing": true,
+      "steps": 2
+    },
+    {
+      "id": 10,
+      "answer": "是",
+      "pred": "是",
+      "ok": true,
+      "ok_missing": false,
+      "steps": 3
+    },
+    {
+      "id": 11,
+      "answer": "否",
+      "pred": "否",
+      "ok": true,
+      "ok_missing": true,
+      "steps": 4
+    },
+    {
+      "id": 12,
+      "answer": "是",
+      "pred": "是",
+      "ok": true,
+      "ok_missing": true,
+      "steps": 2
+    },
+    {
+      "id": 13,
+      "answer": "否",
+      "pred": "否",
+      "ok": true,
+      "ok_missing": true,
+      "steps": 3
+    },
+    {
+      "id": 14,
+      "answer": "是",
+      "pred": "是",
+      "ok": true,
+      "ok_missing": false,
+      "steps": 4
+    },
+    {
+      "id": 15,
+      "answer": "否",
+      "pred": "否",
+      "ok": true,
+      "ok_missing": true,
+      "steps": 2
+    },
+    {
+      "id": 16,
+      "answer": "是",
+      "pred": "是",
+      "ok": true,
+      "ok_missing": false,
+      "steps": 3
+    },
+    {
+      "id": 17,
+      "answer": "否",
+      "pred": "否",
+      "ok": true,
+      "ok_missing": true,
+      "steps": 4
+    },
+    {
+      "id": 18,
+      "answer": "是",
+      "pred": "是",
+      "ok": true,
+      "ok_missing": false,
+      "steps": 2
+    },
+    {
+      "id": 19,
+      "answer": "否",
+      "pred": "否",
+      "ok": true,
+      "ok_missing": true,
+      "steps": 3
+    }
+  ]
+}

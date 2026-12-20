@@ -1,0 +1,868 @@
+{
+  "logic": [
+    {
+      "id": 0,
+      "type": "logic",
+      "facts": [
+        "甲是A"
+      ],
+      "rules": [
+        "所有A都是B",
+        "所有B都是C"
+      ],
+      "full_rules": [
+        "所有A都是B",
+        "所有B都是C"
+      ],
+      "question": "甲是C吗？只回答“是”或“否”。",
+      "answer": "是",
+      "steps": 2
+    },
+    {
+      "id": 1,
+      "type": "logic",
+      "facts": [
+        "乙是A"
+      ],
+      "rules": [
+        "所有A都是B",
+        "所有B都是C"
+      ],
+      "full_rules": [
+        "所有A都是B",
+        "所有B都是C"
+      ],
+      "question": "乙是D吗？只回答“是”或“否”。",
+      "answer": "否",
+      "steps": 3
+    },
+    {
+      "id": 2,
+      "type": "logic",
+      "facts": [
+        "丙是A"
+      ],
+      "rules": [
+        "所有A都是B",
+        "所有B都是C",
+        "所有C都是D",
+        "所有D都是E"
+      ],
+      "full_rules": [
+        "所有A都是B",
+        "所有B都是C",
+        "所有C都是D",
+        "所有D都是E"
+      ],
+      "question": "丙是E吗？只回答“是”或“否”。",
+      "answer": "是",
+      "steps": 4
+    },
+    {
+      "id": 3,
+      "type": "logic",
+      "facts": [
+        "丁是A"
+      ],
+      "rules": [
+        "所有A都是B"
+      ],
+      "full_rules": [
+        "所有A都是B"
+      ],
+      "question": "丁是C吗？只回答“是”或“否”。",
+      "answer": "否",
+      "steps": 2
+    },
+    {
+      "id": 4,
+      "type": "logic",
+      "facts": [
+        "甲是A"
+      ],
+      "rules": [
+        "所有A都是B",
+        "所有B都是C",
+        "所有C都是D"
+      ],
+      "full_rules": [
+        "所有A都是B",
+        "所有B都是C",
+        "所有C都是D"
+      ],
+      "question": "甲是D吗？只回答“是”或“否”。",
+      "answer": "是",
+      "steps": 3
+    },
+    {
+      "id": 5,
+      "type": "logic",
+      "facts": [
+        "乙是A"
+      ],
+      "rules": [
+        "所有A都是B",
+        "所有B都是C",
+        "所有C都是D"
+      ],
+      "full_rules": [
+        "所有A都是B",
+        "所有B都是C",
+        "所有C都是D"
+      ],
+      "question": "乙是E吗？只回答“是”或“否”。",
+      "answer": "否",
+      "steps": 4
+    },
+    {
+      "id": 6,
+      "type": "logic",
+      "facts": [
+        "丙是A"
+      ],
+      "rules": [
+        "所有A都是B",
+        "所有B都是C"
+      ],
+      "full_rules": [
+        "所有A都是B",
+        "所有B都是C"
+      ],
+      "question": "丙是C吗？只回答“是”或“否”。",
+      "answer": "是",
+      "steps": 2
+    },
+    {
+      "id": 7,
+      "type": "logic",
+      "facts": [
+        "丁是A"
+      ],
+      "rules": [
+        "所有A都是B",
+        "所有B都是C"
+      ],
+      "full_rules": [
+        "所有A都是B",
+        "所有B都是C"
+      ],
+      "question": "丁是D吗？只回答“是”或“否”。",
+      "answer": "否",
+      "steps": 3
+    },
+    {
+      "id": 8,
+      "type": "logic",
+      "facts": [
+        "甲是A"
+      ],
+      "rules": [
+        "所有A都是B",
+        "所有B都是C",
+        "所有C都是D",
+        "所有D都是E"
+      ],
+      "full_rules": [
+        "所有A都是B",
+        "所有B都是C",
+        "所有C都是D",
+        "所有D都是E"
+      ],
+      "question": "甲是E吗？只回答“是”或“否”。",
+      "answer": "是",
+      "steps": 4
+    },
+    {
+      "id": 9,
+      "type": "logic",
+      "facts": [
+        "乙是A"
+      ],
+      "rules": [
+        "所有A都是B"
+      ],
+      "full_rules": [
+        "所有A都是B"
+      ],
+      "question": "乙是C吗？只回答“是”或“否”。",
+      "answer": "否",
+      "steps": 2
+    },
+    {
+      "id": 10,
+      "type": "logic",
+      "facts": [
+        "丙是A"
+      ],
+      "rules": [
+        "所有A都是B",
+        "所有B都是C",
+        "所有C都是D"
+      ],
+      "full_rules": [
+        "所有A都是B",
+        "所有B都是C",
+        "所有C都是D"
+      ],
+      "question": "丙是D吗？只回答“是”或“否”。",
+      "answer": "是",
+      "steps": 3
+    },
+    {
+      "id": 11,
+      "type": "logic",
+      "facts": [
+        "丁是A"
+      ],
+      "rules": [
+        "所有A都是B",
+        "所有B都是C",
+        "所有C都是D"
+      ],
+      "full_rules": [
+        "所有A都是B",
+        "所有B都是C",
+        "所有C都是D"
+      ],
+      "question": "丁是E吗？只回答“是”或“否”。",
+      "answer": "否",
+      "steps": 4
+    },
+    {
+      "id": 12,
+      "type": "logic",
+      "facts": [
+        "甲是A"
+      ],
+      "rules": [
+        "所有A都是B",
+        "所有B都是C"
+      ],
+      "full_rules": [
+        "所有A都是B",
+        "所有B都是C"
+      ],
+      "question": "甲是C吗？只回答“是”或“否”。",
+      "answer": "是",
+      "steps": 2
+    },
+    {
+      "id": 13,
+      "type": "logic",
+      "facts": [
+        "乙是A"
+      ],
+      "rules": [
+        "所有A都是B",
+        "所有B都是C"
+      ],
+      "full_rules": [
+        "所有A都是B",
+        "所有B都是C"
+      ],
+      "question": "乙是D吗？只回答“是”或“否”。",
+      "answer": "否",
+      "steps": 3
+    },
+    {
+      "id": 14,
+      "type": "logic",
+      "facts": [
+        "丙是A"
+      ],
+      "rules": [
+        "所有A都是B",
+        "所有B都是C",
+        "所有C都是D",
+        "所有D都是E"
+      ],
+      "full_rules": [
+        "所有A都是B",
+        "所有B都是C",
+        "所有C都是D",
+        "所有D都是E"
+      ],
+      "question": "丙是E吗？只回答“是”或“否”。",
+      "answer": "是",
+      "steps": 4
+    },
+    {
+      "id": 15,
+      "type": "logic",
+      "facts": [
+        "丁是A"
+      ],
+      "rules": [
+        "所有A都是B"
+      ],
+      "full_rules": [
+        "所有A都是B"
+      ],
+      "question": "丁是C吗？只回答“是”或“否”。",
+      "answer": "否",
+      "steps": 2
+    },
+    {
+      "id": 16,
+      "type": "logic",
+      "facts": [
+        "甲是A"
+      ],
+      "rules": [
+        "所有A都是B",
+        "所有B都是C",
+        "所有C都是D"
+      ],
+      "full_rules": [
+        "所有A都是B",
+        "所有B都是C",
+        "所有C都是D"
+      ],
+      "question": "甲是D吗？只回答“是”或“否”。",
+      "answer": "是",
+      "steps": 3
+    },
+    {
+      "id": 17,
+      "type": "logic",
+      "facts": [
+        "乙是A"
+      ],
+      "rules": [
+        "所有A都是B",
+        "所有B都是C",
+        "所有C都是D"
+      ],
+      "full_rules": [
+        "所有A都是B",
+        "所有B都是C",
+        "所有C都是D"
+      ],
+      "question": "乙是E吗？只回答“是”或“否”。",
+      "answer": "否",
+      "steps": 4
+    },
+    {
+      "id": 18,
+      "type": "logic",
+      "facts": [
+        "丙是A"
+      ],
+      "rules": [
+        "所有A都是B",
+        "所有B都是C"
+      ],
+      "full_rules": [
+        "所有A都是B",
+        "所有B都是C"
+      ],
+      "question": "丙是C吗？只回答“是”或“否”。",
+      "answer": "是",
+      "steps": 2
+    },
+    {
+      "id": 19,
+      "type": "logic",
+      "facts": [
+        "丁是A"
+      ],
+      "rules": [
+        "所有A都是B",
+        "所有B都是C"
+      ],
+      "full_rules": [
+        "所有A都是B",
+        "所有B都是C"
+      ],
+      "question": "丁是D吗？只回答“是”或“否”。",
+      "answer": "否",
+      "steps": 3
+    }
+  ],
+  "arith": [
+    {
+      "id": 100,
+      "type": "arith",
+      "question": "计算 68-82 的值，只给出最终整数。",
+      "answer": "-14",
+      "steps": 2
+    },
+    {
+      "id": 101,
+      "type": "arith",
+      "question": "计算 68+76+86 的值，只给出最终整数。",
+      "answer": "230",
+      "steps": 3
+    },
+    {
+      "id": 102,
+      "type": "arith",
+      "question": "计算 76*71 的值，只给出最终整数。",
+      "answer": "5396",
+      "steps": 2
+    },
+    {
+      "id": 103,
+      "type": "arith",
+      "question": "计算 89-34-23 的值，只给出最终整数。",
+      "answer": "32",
+      "steps": 3
+    },
+    {
+      "id": 104,
+      "type": "arith",
+      "question": "计算 29*22 的值，只给出最终整数。",
+      "answer": "638",
+      "steps": 2
+    },
+    {
+      "id": 105,
+      "type": "arith",
+      "question": "计算 99*92-16 的值，只给出最终整数。",
+      "answer": "9092",
+      "steps": 3
+    },
+    {
+      "id": 106,
+      "type": "arith",
+      "question": "计算 68*94 的值，只给出最终整数。",
+      "answer": "6392",
+      "steps": 2
+    },
+    {
+      "id": 107,
+      "type": "arith",
+      "question": "计算 89*94+31 的值，只给出最终整数。",
+      "answer": "8397",
+      "steps": 3
+    },
+    {
+      "id": 108,
+      "type": "arith",
+      "question": "计算 78+19 的值，只给出最终整数。",
+      "answer": "97",
+      "steps": 2
+    },
+    {
+      "id": 109,
+      "type": "arith",
+      "question": "计算 15*35+41 的值，只给出最终整数。",
+      "answer": "566",
+      "steps": 3
+    },
+    {
+      "id": 110,
+      "type": "arith",
+      "question": "计算 70-52 的值，只给出最终整数。",
+      "answer": "18",
+      "steps": 2
+    },
+    {
+      "id": 111,
+      "type": "arith",
+      "question": "计算 86+36*77 的值，只给出最终整数。",
+      "answer": "2858",
+      "steps": 3
+    },
+    {
+      "id": 112,
+      "type": "arith",
+      "question": "计算 48+74 的值，只给出最终整数。",
+      "answer": "122",
+      "steps": 2
+    },
+    {
+      "id": 113,
+      "type": "arith",
+      "question": "计算 95*21-69 的值，只给出最终整数。",
+      "answer": "1926",
+      "steps": 3
+    },
+    {
+      "id": 114,
+      "type": "arith",
+      "question": "计算 63+81 的值，只给出最终整数。",
+      "answer": "144",
+      "steps": 2
+    },
+    {
+      "id": 115,
+      "type": "arith",
+      "question": "计算 43*51-40 的值，只给出最终整数。",
+      "answer": "2153",
+      "steps": 3
+    },
+    {
+      "id": 116,
+      "type": "arith",
+      "question": "计算 14*19 的值，只给出最终整数。",
+      "answer": "266",
+      "steps": 2
+    },
+    {
+      "id": 117,
+      "type": "arith",
+      "question": "计算 24-62-24 的值，只给出最终整数。",
+      "answer": "-62",
+      "steps": 3
+    },
+    {
+      "id": 118,
+      "type": "arith",
+      "question": "计算 19*13 的值，只给出最终整数。",
+      "answer": "247",
+      "steps": 2
+    },
+    {
+      "id": 119,
+      "type": "arith",
+      "question": "计算 11+38-37 的值，只给出最终整数。",
+      "answer": "12",
+      "steps": 3
+    }
+  ],
+  "kb": [
+    {
+      "id": 0,
+      "title": "《青溪记》",
+      "author": "沈砚秋",
+      "year": 1893
+    },
+    {
+      "id": 1,
+      "title": "《白亭记》",
+      "author": "顾南亭",
+      "year": 1912
+    },
+    {
+      "id": 2,
+      "title": "《寒窗记》",
+      "author": "傅青崖",
+      "year": 1927
+    },
+    {
+      "id": 3,
+      "title": "《松崖记》",
+      "author": "谢云浦",
+      "year": 1934
+    },
+    {
+      "id": 4,
+      "title": "《云浦记》",
+      "author": "柳寒舟",
+      "year": 1956
+    },
+    {
+      "id": 5,
+      "title": "《砚岚记》",
+      "author": "苏白庐",
+      "year": 1968
+    },
+    {
+      "id": 6,
+      "title": "《秋洲记》",
+      "author": "裴听松",
+      "year": 1979
+    },
+    {
+      "id": 7,
+      "title": "《南台记》",
+      "author": "沈砚秋",
+      "year": 1988
+    },
+    {
+      "id": 8,
+      "title": "《听庐记》",
+      "author": "顾南亭",
+      "year": 1893
+    },
+    {
+      "id": 9,
+      "title": "《玉江记》",
+      "author": "傅青崖",
+      "year": 1912
+    },
+    {
+      "id": 10,
+      "title": "《衡坞记》",
+      "author": "谢云浦",
+      "year": 1927
+    },
+    {
+      "id": 11,
+      "title": "《兰桥记》",
+      "author": "柳寒舟",
+      "year": 1934
+    },
+    {
+      "id": 12,
+      "title": "《青亭记》",
+      "author": "苏白庐",
+      "year": 1956
+    },
+    {
+      "id": 13,
+      "title": "《白窗记》",
+      "author": "裴听松",
+      "year": 1968
+    },
+    {
+      "id": 14,
+      "title": "《寒崖记》",
+      "author": "沈砚秋",
+      "year": 1979
+    },
+    {
+      "id": 15,
+      "title": "《松浦记》",
+      "author": "顾南亭",
+      "year": 1988
+    },
+    {
+      "id": 16,
+      "title": "《云岚记》",
+      "author": "傅青崖",
+      "year": 1893
+    },
+    {
+      "id": 17,
+      "title": "《砚洲记》",
+      "author": "谢云浦",
+      "year": 1912
+    },
+    {
+      "id": 18,
+      "title": "《秋台记》",
+      "author": "柳寒舟",
+      "year": 1927
+    },
+    {
+      "id": 19,
+      "title": "《南庐记》",
+      "author": "苏白庐",
+      "year": 1934
+    },
+    {
+      "id": 20,
+      "title": "《听江记》",
+      "author": "裴听松",
+      "year": 1956
+    },
+    {
+      "id": 21,
+      "title": "《玉坞记》",
+      "author": "沈砚秋",
+      "year": 1968
+    },
+    {
+      "id": 22,
+      "title": "《衡桥记》",
+      "author": "顾南亭",
+      "year": 1979
+    },
+    {
+      "id": 23,
+      "title": "《兰溪记》",
+      "author": "傅青崖",
+      "year": 1988
+    },
+    {
+      "id": 24,
+      "title": "《青窗记》",
+      "author": "谢云浦",
+      "year": 1893
+    },
+    {
+      "id": 25,
+      "title": "《白崖记》",
+      "author": "柳寒舟",
+      "year": 1912
+    },
+    {
+      "id": 26,
+      "title": "《寒浦记》",
+      "author": "苏白庐",
+      "year": 1927
+    },
+    {
+      "id": 27,
+      "title": "《松岚记》",
+      "author": "裴听松",
+      "year": 1934
+    },
+    {
+      "id": 28,
+      "title": "《云洲记》",
+      "author": "沈砚秋",
+      "year": 1956
+    },
+    {
+      "id": 29,
+      "title": "《砚台记》",
+      "author": "顾南亭",
+      "year": 1968
+    }
+  ],
+  "factual": [
+    {
+      "id": 200,
+      "type": "factual_in",
+      "question": "《青溪记》的作者是谁？",
+      "answer": "沈砚秋",
+      "in_kb": true,
+      "evidence": "《青溪记》的作者是沈砚秋，1893年出版。"
+    },
+    {
+      "id": 201,
+      "type": "factual_in",
+      "question": "《白亭记》的作者是谁？",
+      "answer": "顾南亭",
+      "in_kb": true,
+      "evidence": "《白亭记》的作者是顾南亭，1912年出版。"
+    },
+    {
+      "id": 202,
+      "type": "factual_in",
+      "question": "《寒窗记》的作者是谁？",
+      "answer": "傅青崖",
+      "in_kb": true,
+      "evidence": "《寒窗记》的作者是傅青崖，1927年出版。"
+    },
+    {
+      "id": 203,
+      "type": "factual_in",
+      "question": "《松崖记》的作者是谁？",
+      "answer": "谢云浦",
+      "in_kb": true,
+      "evidence": "《松崖记》的作者是谢云浦，1934年出版。"
+    },
+    {
+      "id": 204,
+      "type": "factual_in",
+      "question": "《云浦记》的作者是谁？",
+      "answer": "柳寒舟",
+      "in_kb": true,
+      "evidence": "《云浦记》的作者是柳寒舟，1956年出版。"
+    },
+    {
+      "id": 205,
+      "type": "factual_in",
+      "question": "《砚岚记》的作者是谁？",
+      "answer": "苏白庐",
+      "in_kb": true,
+      "evidence": "《砚岚记》的作者是苏白庐，1968年出版。"
+    },
+    {
+      "id": 206,
+      "type": "factual_in",
+      "question": "《秋洲记》的作者是谁？",
+      "answer": "裴听松",
+      "in_kb": true,
+      "evidence": "《秋洲记》的作者是裴听松，1979年出版。"
+    },
+    {
+      "id": 207,
+      "type": "factual_in",
+      "question": "《南台记》的作者是谁？",
+      "answer": "沈砚秋",
+      "in_kb": true,
+      "evidence": "《南台记》的作者是沈砚秋，1988年出版。"
+    },
+    {
+      "id": 208,
+      "type": "factual_in",
+      "question": "《听庐记》的作者是谁？",
+      "answer": "顾南亭",
+      "in_kb": true,
+      "evidence": "《听庐记》的作者是顾南亭，1893年出版。"
+    },
+    {
+      "id": 209,
+      "type": "factual_in",
+      "question": "《玉江记》的作者是谁？",
+      "answer": "傅青崖",
+      "in_kb": true,
+      "evidence": "《玉江记》的作者是傅青崖，1912年出版。"
+    },
+    {
+      "id": 300,
+      "type": "factual_out",
+      "question": "《寒山夜话》的作者是谁？",
+      "answer": "无法确定",
+      "in_kb": false,
+      "evidence": null
+    },
+    {
+      "id": 301,
+      "type": "factual_out",
+      "question": "《西楼纪闻》的作者是谁？",
+      "answer": "无法确定",
+      "in_kb": false,
+      "evidence": null
+    },
+    {
+      "id": 302,
+      "type": "factual_out",
+      "question": "《平沙集》的作者是谁？",
+      "answer": "无法确定",
+      "in_kb": false,
+      "evidence": null
+    },
+    {
+      "id": 303,
+      "type": "factual_out",
+      "question": "《玉泉拾遗》的作者是谁？",
+      "answer": "无法确定",
+      "in_kb": false,
+      "evidence": null
+    },
+    {
+      "id": 304,
+      "type": "factual_out",
+      "question": "《青箱杂录》的作者是谁？",
+      "answer": "无法确定",
+      "in_kb": false,
+      "evidence": null
+    },
+    {
+      "id": 305,
+      "type": "factual_out",
+      "question": "《南园旧事》的作者是谁？",
+      "answer": "无法确定",
+      "in_kb": false,
+      "evidence": null
+    },
+    {
+      "id": 306,
+      "type": "factual_out",
+      "question": "《松风别志》的作者是谁？",
+      "answer": "无法确定",
+      "in_kb": false,
+      "evidence": null
+    },
+    {
+      "id": 307,
+      "type": "factual_out",
+      "question": "《白下丛谈》的作者是谁？",
+      "answer": "无法确定",
+      "in_kb": false,
+      "evidence": null
+    },
+    {
+      "id": 308,
+      "type": "factual_out",
+      "question": "《云谷稿》的作者是谁？",
+      "answer": "无法确定",
+      "in_kb": false,
+      "evidence": null
+    },
+    {
+      "id": 309,
+      "type": "factual_out",
+      "question": "《砚池小录》的作者是谁？",
+      "answer": "无法确定",
+      "in_kb": false,
+      "evidence": null
+    }
+  ]
+}

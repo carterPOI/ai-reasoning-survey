@@ -1,0 +1,405 @@
+[
+  {
+    "title": "Unpacking AI. The Logic Theorist",
+    "author": "",
+    "container": "Artificial Intelligence/ Human Intelligence",
+    "year": 2021,
+    "doi": "10.1142/9789811232886_0003",
+    "found": true
+  },
+  {
+    "title": "A Machine-Oriented Logic Based on the Resolution Principle",
+    "author": "Robinson",
+    "container": "Automation of Reasoning",
+    "year": 1965,
+    "doi": "10.1007/978-3-642-81952-0_26",
+    "found": true
+  },
+  {
+    "title": "Depth-First Search",
+    "author": "",
+    "container": "Graph Algorithms",
+    "year": 2011,
+    "doi": "10.1017/cbo9781139015165.006",
+    "found": true
+  },
+  {
+    "title": "A theory of the origin of institutionalized behavior",
+    "author": "",
+    "year": 0,
+    "found": false,
+    "err": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "title": "Explanation-Based Generalization for Planning",
+    "author": "",
+    "container": "Encyclopedia of Machine Learning",
+    "year": 2011,
+    "doi": "10.1007/978-0-387-30164-8_295",
+    "found": true
+  },
+  {
+    "title": "Inductive Logic Programming",
+    "author": "",
+    "container": "SpringerReference",
+    "year": null,
+    "doi": "10.1007/springerreference_301802",
+    "found": true
+  },
+  {
+    "title": "Preface to the Special Issue on Connectionist Symbol Processing",
+    "author": "Hinton",
+    "container": "Connectionist Symbol Processing",
+    "year": 1991,
+    "doi": "10.7551/mitpress/2102.003.0001",
+    "found": true
+  },
+  {
+    "title": "On the computational power of neural nets",
+    "author": "Siegelmann",
+    "year": 1995,
+    "found": false,
+    "err": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "title": "Learning Representations by Back-Propagating Errors",
+    "author": "Rumelhart; Hinton; Williams",
+    "container": "Cognitive Modeling",
+    "year": 2002,
+    "doi": "10.7551/mitpress/1888.003.0013",
+    "found": true
+  },
+  {
+    "title": "Figure 4: Long short-term memory.",
+    "author": "",
+    "container": "",
+    "year": null,
+    "doi": "10.7717/peerjcs.216/fig-4",
+    "found": true
+  },
+  {
+    "title": "AligNART: Non-autoregressive Neural Machine Translation by Jointly Learning to Estimate Alignment and Translate",
+    "author": "Song; Kim; Yoon",
+    "container": "Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing",
+    "year": 2021,
+    "doi": "10.18653/v1/2021.emnlp-main.1",
+    "found": true
+  },
+  {
+    "title": "Attention Is All You Need: An Analysis Of The Valuation Of Artificial Intelligence Tokens",
+    "author": "Akpan",
+    "container": "",
+    "year": 2024,
+    "doi": "10.2139/ssrn.4993784",
+    "found": true
+  },
+  {
+    "title": "Chain of thought prompting elicits reasoning in large language models",
+    "author": "Wei",
+    "year": 2022,
+    "found": false,
+    "err": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "title": "Multimodal Chain-of-Thought Reasoning in Language Models",
+    "author": "Thoram",
+    "container": "",
+    "year": 2025,
+    "doi": "10.59350/90sh1-hbs94",
+    "found": true
+  },
+  {
+    "title": "Large Language Models Are Zero-Shot Reasoners",
+    "author": "Kojima; Gu; Reid",
+    "container": "Advances in Neural Information Processing Systems 35",
+    "year": 2022,
+    "doi": "10.52202/068431-1613",
+    "found": true
+  },
+  {
+    "title": "Tree of thoughts: deliberate problem solving with large language models",
+    "author": "Yao",
+    "year": 2023,
+    "found": false,
+    "err": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "title": "Active Prompting with Chain-of-Thought: Revolutionising Reasoning in Large Language Models",
+    "author": "Bhirawa",
+    "container": "",
+    "year": 2025,
+    "doi": "10.59350/hqv3w-d3q61",
+    "found": true
+  },
+  {
+    "title": "Synergizing Large Language Models and Knowledge-Based Reasoning for Interpretable Feature Engineering",
+    "author": "Bouadi; Alavi; Benbernou",
+    "container": "Proceedings of the ACM on Web Conference 2025",
+    "year": 2025,
+    "doi": "10.1145/3696410.3714720",
+    "found": true
+  },
+  {
+    "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+    "author": "Madaan; Tandon; Gupta",
+    "container": "Advances in Neural Information Processing Systems 36",
+    "year": 2023,
+    "doi": "10.52202/075280-2019",
+    "found": true
+  },
+  {
+    "title": "Mycoplasma hyosynoviae: What we know (and mostly what we do not know)",
+    "author": "Pieters",
+    "container": "AASV Pre-Conference Seminars",
+    "year": null,
+    "doi": "10.54846/am2025/s7-3",
+    "found": true
+  },
+  {
+    "title": "Misconception Analysis Borrowing From Literacy to Solve Math Word Problems With Technology",
+    "author": "Groene",
+    "container": "Proceedings of the 2019 AERA Annual Meeting",
+    "year": 2019,
+    "doi": "10.3102/1444452",
+    "found": true
+  },
+  {
+    "title": "Solving Quantitative Reasoning Problems with Language Models",
+    "author": "Lewkowycz; Andreassen; Dohan",
+    "container": "Advances in Neural Information Processing Systems 35",
+    "year": 2022,
+    "doi": "10.52202/068431-0278",
+    "found": true
+  },
+  {
+    "title": "How Do I Verify KYC in Kraken? Step by Step 2026",
+    "author": "diton",
+    "container": "",
+    "year": 2026,
+    "doi": "10.55277/researchhub.omx6q5yq",
+    "found": true
+  },
+  {
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "author": "Anirudh Gannarapu",
+    "container": "Mathematics for Applications",
+    "year": 2026,
+    "doi": "10.66838/ma.276",
+    "found": true
+  },
+  {
+    "title": "Retrieval-based Knowledge Augmented Vision Language Pre-training",
+    "author": "Rao; Shan; Liu",
+    "container": "Proceedings of the 31st ACM International Conference on Multimedia",
+    "year": 2023,
+    "doi": "10.1145/3581783.3613848",
+    "found": true
+  },
+  {
+    "title": "Proteins Need Extra Attention: Improving the Predictive Power of Protein Language Models on Mutational Datasets with Hint Tokens",
+    "author": "Li; Perez; Giannakoulias",
+    "container": "",
+    "year": 2023,
+    "doi": "10.1101/2023.12.05.570055",
+    "found": true
+  },
+  {
+    "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+    "author": "Karpukhin; Oguz; Min",
+    "container": "Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+    "year": 2020,
+    "doi": "10.18653/v1/2020.emnlp-main.550",
+    "found": true
+  },
+  {
+    "title": "Learning to Retrieve, Generate, and Compress: A Unified View of Efficient RAG",
+    "author": "Brontes; Genesis; Noa",
+    "container": "",
+    "year": 2025,
+    "doi": "10.20944/preprints202508.1211.v1",
+    "found": true
+  },
+  {
+    "title": "Corrective Retrieval Augmented Generation",
+    "author": "Yan; Gu; Zhu",
+    "container": "",
+    "year": 2025,
+    "doi": "10.2139/ssrn.5267341",
+    "found": true
+  },
+  {
+    "title": "RAGAs: Automated Evaluation of Retrieval Augmented Generation",
+    "author": "Es; James; Espinosa Anke",
+    "container": "Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics: System Demonstrations",
+    "year": 2024,
+    "doi": "10.18653/v1/2024.eacl-demo.16",
+    "found": true
+  },
+  {
+    "title": "A Survey on Hallucination in Large Language and Foundation Models",
+    "author": "Ahadian; Guan",
+    "container": "",
+    "year": 2025,
+    "doi": "10.20944/preprints202504.1236.v1",
+    "found": true
+  },
+  {
+    "title": "A Survey on Hallucination in Large Language and Foundation Models",
+    "author": "Ahadian; Guan",
+    "container": "",
+    "year": 2025,
+    "doi": "10.20944/preprints202504.1236.v1",
+    "found": true
+  },
+  {
+    "title": "Understanding Emergent Abilities in Large Language Models",
+    "author": "Su",
+    "container": "",
+    "year": 2026,
+    "doi": "10.2139/ssrn.6584019",
+    "found": true
+  },
+  {
+    "title": "Faith and Fate: Limits of Transformers on Compositionality",
+    "author": "Dziri; Lu; Sclar",
+    "container": "Advances in Neural Information Processing Systems 36",
+    "year": 2023,
+    "doi": "10.52202/075280-3081",
+    "found": true
+  },
+  {
+    "title": "Physics of Language Models: Part 3.1, Knowledge Storage and Extraction",
+    "author": "Allen-Zhu; Li",
+    "container": "",
+    "year": 2025,
+    "doi": "10.2139/ssrn.5250633",
+    "found": true
+  },
+  {
+    "title": "Self-verification of large language models for math word problems",
+    "author": "Wang",
+    "container": "",
+    "year": null,
+    "doi": "10.14711/thesis-991013246559203412",
+    "found": true
+  },
+  {
+    "title": "Imitation versus Innovation: What children can do that large language and language-and-vision models cannot (yet)?",
+    "author": "Yiu; Kosoy; gopnik",
+    "container": "",
+    "year": 2023,
+    "doi": "10.31234/osf.io/kt9es",
+    "found": true
+  },
+  {
+    "title": "Self-Correction Bench: Uncovering and Addressing the Self-Correction Blind Spot in Large Language Models",
+    "author": "Tsui",
+    "container": "Third Annual Conference on Language Modeling (COLM 2026)",
+    "year": 2026,
+    "doi": "10.52202/087202-0131",
+    "found": true
+  },
+  {
+    "title": "Empowering Multi-step Reasoning across Languages via Program-Aided Language Models",
+    "author": "Ranaldi; Pucci; Haddow",
+    "container": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing",
+    "year": 2024,
+    "doi": "10.18653/v1/2024.emnlp-main.678",
+    "found": true
+  },
+  {
+    "title": "Program of Thoughts",
+    "author": "Thoram",
+    "container": "",
+    "year": 2025,
+    "doi": "10.59350/f2t8g-bcn20",
+    "found": true
+  },
+  {
+    "title": "Nonequilibrium training dynamics and scaling laws of language models",
+    "author": "Xu",
+    "container": "",
+    "year": 2026,
+    "doi": "10.21203/rs.3.rs-10529159/v1",
+    "found": true
+  },
+  {
+    "title": "Hierarchical Prompt Composition for Memory-Efficient Open-World Continual Learning in Vision-Language Foundation Models",
+    "author": "SIHAM",
+    "container": "",
+    "year": 2025,
+    "doi": "10.21203/rs.3.rs-7970696/v1",
+    "found": true
+  },
+  {
+    "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+    "author": "Schaeffer; Miranda; Koyejo",
+    "container": "Advances in Neural Information Processing Systems 36",
+    "year": 2023,
+    "doi": "10.52202/075280-2425",
+    "found": true
+  },
+  {
+    "title": "Neuro-Symbolic Artificial Intelligence: The State of the Art",
+    "author": "",
+    "container": "Frontiers in Artificial Intelligence and Applications",
+    "year": 2021,
+    "doi": "10.3233/faia342",
+    "found": true
+  },
+  {
+    "title": "Neurosymbolic AI: the 3rd wave",
+    "author": "Garcez; Lamb",
+    "container": "Artificial Intelligence Review",
+    "year": 2023,
+    "doi": "10.1007/s10462-023-10448-w",
+    "found": true
+  },
+  {
+    "title": "Don’t Trust ChatGPT when your Question is not in English: A Study of Multilingual Abilities and Types of LLMs",
+    "author": "Zhang; Li; Hauer",
+    "container": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+    "year": 2023,
+    "doi": "10.18653/v1/2023.emnlp-main.491",
+    "found": true
+  },
+  {
+    "title": "Long-form factuality in large language models",
+    "author": "Wei; Yang; Song",
+    "container": "Advances in Neural Information Processing Systems 37",
+    "year": 2024,
+    "doi": "10.52202/079017-2567",
+    "found": true
+  },
+  {
+    "title": "Autonomous agents for sequential decision making",
+    "author": "Wang",
+    "year": 2023,
+    "found": false,
+    "err": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "title": "Monte Carlo Tree Search for Graph Reasoning in Large Language Model Agents",
+    "author": "Liu",
+    "container": "Proceedings of the 34th ACM International Conference on Information and Knowledge Management",
+    "year": 2025,
+    "doi": "10.1145/3746252.3760854",
+    "found": true
+  },
+  {
+    "title": "What’s Deep About Deep Learning?",
+    "author": "",
+    "container": "Deep Learning",
+    "year": 2018,
+    "doi": "10.4135/9781506368603.n2",
+    "found": true
+  },
+  {
+    "title": "Reasoning in Large Language Models: A Survey",
+    "author": "Fu; Kang; Zhao",
+    "container": "",
+    "year": 2025,
+    "doi": "10.20944/preprints202510.1024.v1",
+    "found": true
+  }
+]

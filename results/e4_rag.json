@@ -1,0 +1,39 @@
+{
+  "summary": {
+    "none": {
+      "fact_acc_in_kb": 0.0,
+      "hallucination_rate": 1.0,
+      "refuse_rate_out_kb": 0.0,
+      "overall_acc": 0.0
+    },
+    "rag": {
+      "fact_acc_in_kb": 1.0,
+      "hallucination_rate": 0.15,
+      "refuse_rate_out_kb": 0.7,
+      "overall_acc": 0.85
+    },
+    "rag_cite": {
+      "fact_acc_in_kb": 1.0,
+      "hallucination_rate": 0.0,
+      "refuse_rate_out_kb": 1.0,
+      "overall_acc": 1.0
+    },
+    "rag_selfcheck": {
+      "fact_acc_in_kb": 1.0,
+      "hallucination_rate": 0.0,
+      "refuse_rate_out_kb": 1.0,
+      "overall_acc": 1.0
+    }
+  },
+  "usage": {
+    "calls": 80,
+    "prompt_tokens": 6322,
+    "completion_tokens": 7438
+  },
+  "detail": {
+    "none": [],
+    "rag": [],
+    "rag_cite": [],
+    "rag_selfcheck": []
+  }
+}

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>推理技术演进 · 演示</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1280px; height: 720px; overflow: hidden; background: #0f172a; }
+  body { font-family: "PingFang SC", "Hiragino Sans GB", "Heiti TC", sans-serif; color: #e2e8f0; }
+  #stage { position: relative; width: 1280px; height: 720px; }
+  section { position: absolute; inset: 0; padding: 46px 60px; opacity: 0; }
+  h1 { font-size: 42px; font-weight: 700; line-height: 1.3; }
+  h2 { font-size: 30px; font-weight: 700; margin-bottom: 8px; }
+  .sub { font-size: 18px; color: #94a3b8; margin-top: 14px; }
+  .accent { color: #38bdf8; }
+  .warn { color: #fb7185; }
+  .ok { color: #34d399; }
+  [data-t] { opacity: 0; transition: opacity .25s ease, transform .25s ease; transform: translateY(8px); }
+  [data-t].on { opacity: 1; transform: translateY(0); }
+  .lanes { display: flex; gap: 16px; margin-top: 46px; }
+  .lane { flex: 1; background: #1e293b; border-radius: 14px; padding: 20px 16px; border-top: 4px solid #38bdf8; }
+  .lane h3 { font-size: 20px; margin-bottom: 10px; }
+  .lane p { font-size: 15px; color: #94a3b8; line-height: 1.7; }
+  .card { background: #1e293b; border-radius: 16px; padding: 24px 28px; margin-top: 18px; }
+  .card .q { font-size: 22px; line-height: 1.6; }
+  .card .lab { font-size: 14px; color: #94a3b8; letter-spacing: 1px; margin-bottom: 8px; }
+  .step { font-size: 19px; line-height: 1.9; color: #cbd5e1; }
+  .tag { display: inline-block; font-size: 14px; padding: 3px 10px; border-radius: 999px; margin-left: 8px; }
+  .tag.bad { background: #7f1d1d; color: #fecaca; }
+  .tag.good { background: #064e3b; color: #a7f3d0; }
+  .bars { display: flex; align-items: flex-end; gap: 40px; height: 300px; margin-top: 26px; padding-left: 10px; }
+  .bar { width: 150px; background: #38bdf8; border-radius: 10px 10px 0 0; position: relative; }
+  .bar span { position: absolute; top: -30px; left: 0; width: 100%; text-align: center; font-size: 20px; font-weight: 700; }
+  .bar em { position: absolute; bottom: -34px; left: -20px; width: 190px; text-align: center; font-size: 15px; color: #94a3b8; font-style: normal; }
+  footer { position: absolute; bottom: 20px; left: 60px; font-size: 14px; color: #64748b; }
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <section data-start="0" data-end="11">
+    <h1 data-t="0.3">从符号规则到检索增强</h1>
+    <div class="sub" data-t="1.2">人工智能推理技术的演进脉络与统一分类框架</div>
+    <div class="lanes">
+      <div class="lane" data-t="2.2"><h3>符号推理</h3><p>1956–1980s<br>逻辑理论机 · 归结原理 · 专家系统</p></div>
+      <div class="lane" data-t="4.2"><h3>神经推理</h3><p>1986–2016<br>反向传播 · 循环网络 · 注意力机制</p></div>
+      <div class="lane" data-t="6.2"><h3>大模型推理</h3><p>2017–2023<br>思维链 · 自一致投票 · 自我检验</p></div>
+      <div class="lane" data-t="8.2"><h3>检索增强</h3><p>2020–至今<br>检索增强生成 · 引用核查 · 自检拒答</p></div>
+    </div>
+  </section>
+
+  <section data-start="11" data-end="25">
+    <h2>实验一 · 符号推理</h2>
+    <div class="sub">推理交给人工写下并持续维护的规则</div>
+    <div class="card" data-t="12.0">
+      <div class="lab">题目</div>
+      <div class="q">已知：甲是A；所有A都是B；所有B都是C。问：甲是C吗？</div>
+    </div>
+    <div class="card" data-t="14.0">
+      <div class="lab">前向链推理机</div>
+      <div class="step" data-t="14.6">① 甲是A &nbsp;→&nbsp; 规则“所有A都是B” &nbsp;→&nbsp; 推出 甲是B</div>
+      <div class="step" data-t="16.2">② 甲是B &nbsp;→&nbsp; 规则“所有B都是C” &nbsp;→&nbsp; 推出 甲是C</div>
+      <div class="step" data-t="17.8">③ 查询命中 &nbsp;→&nbsp; <span class="ok">答案：是</span> <span class="tag good">规则完备 · 准确率 1.00</span></div>
+    </div>
+    <div class="card" data-t="20.0">
+      <div class="lab">对照：随机删掉三成规则</div>
+      <div class="step" data-t="20.8">规则链断掉一环 → 推不出 甲是C → <span class="warn">准确率降至 0.60</span> <span class="tag bad">脆弱 · 依赖知识形式化</span></div>
+    </div>
+  </section>
+
+  <section data-start="25" data-end="39">
+    <h2>实验三 · 大模型推理</h2>
+    <div class="sub">同一个模型、同一道题，只改提示方式</div>
+    <div class="card" data-t="26.0">
+      <div class="lab">直接作答</div>
+      <div class="q">“甲是C吗？只输出答案。” → <span class="warn">模型未能给出正确判断</span> <span class="tag bad">总体准确率 0.33</span></div>
+    </div>
+    <div class="card" data-t="28.6">
+      <div class="lab">链式思考</div>
+      <div class="q">甲是A，所有A都是B，所以甲是B；所有B都是C，所以甲是C。<br>答案：是 <span class="tag good">总体准确率 0.93</span></div>
+    </div>
+    <div class="card" data-t="32.2">
+      <div class="lab">自一致投票（采样 3 次取多数）</div>
+      <div class="q">多次采样再投票 → <span class="ok">总体准确率 0.98</span> <span class="tag good">最稳，但调用成本 ×3</span></div>
+    </div>
+    <div class="card" data-t="35.2">
+      <div class="lab">自我检验</div>
+      <div class="q">让模型检查并改正自己的推理 → <span class="warn">准确率 0.88，反而低于单次链式思考</span> <span class="tag bad">自己查自己，容易把对的改错</span></div>
+    </div>
+  </section>
+
+  <section data-start="39" data-end="53">
+    <h2>实验四 · 检索增强与幻觉抑制</h2>
+    <div class="sub">知识库里没有的东西，模型会说得很肯定</div>
+    <div class="card" data-t="40.0">
+      <div class="lab">不检索</div>
+      <div class="q">《青溪记》的作者是谁？ → <span class="warn">模型给出一个编造的答案</span> <span class="tag bad">幻觉率 1.00</span></div>
+    </div>
+    <div class="card" data-t="43.0">
+      <div class="lab">检索增强</div>
+      <div class="q">先把资料放进上下文：<span class="accent">《青溪记》的作者是沈砚秋，1893年出版。</span><br>再问 → 答案：沈砚秋 <span class="tag good">库内题正确率 1.00，幻觉率 0.15</span></div>
+    </div>
+    <div class="card" data-t="46.6">
+      <div class="lab">检索 + 引用核查</div>
+      <div class="q">要求回答必须给出资料原文作为依据并自动核对 → <span class="ok">幻觉率 0.00</span> <span class="tag good">库外题 100% 正确拒答</span></div>
+    </div>
+    <div class="card" data-t="49.4">
+      <div class="lab">关键区别</div>
+      <div class="q">检索解决“有没有依据”，验证机制解决“缺依据时敢不敢承认不知道”。</div>
+    </div>
+  </section>
+
+  <section data-start="53" data-end="60">
+    <h2>四类方法在各自最佳条件下的准确率</h2>
+    <div class="bars">
+      <div class="bar" data-t="53.4" style="height: 290px;"><span>1.00</span><em>符号推理<br>（规则完备）</em></div>
+      <div class="bar" data-t="54.2" style="height: 279px; background:#55a868;"><span>0.96</span><em>神经推理<br>（训练长度内）</em></div>
+      <div class="bar" data-t="55.0" style="height: 284px; background:#c44e52;"><span>0.98</span><em>大模型推理<br>（自一致投票）</em></div>
+      <div class="bar" data-t="55.8" style="height: 290px; background:#cc8b3c;"><span>1.00</span><em>检索增强<br>（检索+引用核查）</em></div>
+    </div>
+    <div class="sub" data-t="57.0" style="margin-top: 54px;">
+      没有一种方法在“准确、可解释、低成本、可外推”上全面胜出 —— 它们互补，而非替代。
+    </div>
+  </section>
+
+  <footer>演示数据来自 results/ 目录下的四组真实实验结果</footer>
+</div>
+<script>
+  const secs = [...document.querySelectorAll('section')];
+  const timed = [...document.querySelectorAll('[data-t]')];
+  window.render = function (t) {
+    for (const s of secs) {
+      const st = +s.dataset.start, en = +s.dataset.end;
+      s.style.opacity = (t >= st && t < en) ? 1 : 0;
+    }
+    for (const el of timed) {
+      el.classList.toggle('on', t >= +el.dataset.t);
+    }
+  };
+  window.render(0);
+</script>
+</body>
+</html>

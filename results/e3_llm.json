@@ -1,0 +1,1486 @@
+{
+  "summary": {
+    "strategies": {
+      "direct": {
+        "acc": 0.325,
+        "acc_logic": 0.0,
+        "acc_arith": 0.65,
+        "avg_calls_per_item": 1.0
+      },
+      "cot": {
+        "acc": 0.925,
+        "acc_logic": 0.85,
+        "acc_arith": 1.0,
+        "avg_calls_per_item": 1.0
+      },
+      "sc": {
+        "acc": 0.975,
+        "acc_logic": 0.95,
+        "acc_arith": 1.0,
+        "avg_calls_per_item": 3.0
+      },
+      "selfcheck": {
+        "acc": 0.875,
+        "acc_logic": 0.75,
+        "acc_arith": 1.0,
+        "avg_calls_per_item": 2.0
+      }
+    },
+    "usage": {
+      "calls": 280,
+      "prompt_tokens": 23050,
+      "completion_tokens": 57844
+    },
+    "n_items": 40
+  },
+  "detail": {
+    "direct": [
+      {
+        "id": 0,
+        "type": "logic",
+        "answer": "是",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 1,
+        "type": "logic",
+        "answer": "否",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 2,
+        "type": "logic",
+        "answer": "是",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 3,
+        "type": "logic",
+        "answer": "否",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 4,
+        "type": "logic",
+        "answer": "是",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 5,
+        "type": "logic",
+        "answer": "否",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 6,
+        "type": "logic",
+        "answer": "是",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 7,
+        "type": "logic",
+        "answer": "否",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 8,
+        "type": "logic",
+        "answer": "是",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 9,
+        "type": "logic",
+        "answer": "否",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 10,
+        "type": "logic",
+        "answer": "是",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 11,
+        "type": "logic",
+        "answer": "否",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 12,
+        "type": "logic",
+        "answer": "是",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 13,
+        "type": "logic",
+        "answer": "否",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 14,
+        "type": "logic",
+        "answer": "是",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 15,
+        "type": "logic",
+        "answer": "否",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 16,
+        "type": "logic",
+        "answer": "是",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 17,
+        "type": "logic",
+        "answer": "否",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 18,
+        "type": "logic",
+        "answer": "是",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 19,
+        "type": "logic",
+        "answer": "否",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 100,
+        "type": "arith",
+        "answer": "-14",
+        "pred": "-14",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "-14"
+      },
+      {
+        "id": 101,
+        "type": "arith",
+        "answer": "230",
+        "pred": "230",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "230"
+      },
+      {
+        "id": 102,
+        "type": "arith",
+        "answer": "5396",
+        "pred": "5396",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "5396"
+      },
+      {
+        "id": 103,
+        "type": "arith",
+        "answer": "32",
+        "pred": "32",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "32"
+      },
+      {
+        "id": 104,
+        "type": "arith",
+        "answer": "638",
+        "pred": "638",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "638"
+      },
+      {
+        "id": 105,
+        "type": "arith",
+        "answer": "9092",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 106,
+        "type": "arith",
+        "answer": "6392",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 107,
+        "type": "arith",
+        "answer": "8397",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 108,
+        "type": "arith",
+        "answer": "97",
+        "pred": "97",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "97"
+      },
+      {
+        "id": 109,
+        "type": "arith",
+        "answer": "566",
+        "pred": "566",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "566"
+      },
+      {
+        "id": 110,
+        "type": "arith",
+        "answer": "18",
+        "pred": "18",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "18"
+      },
+      {
+        "id": 111,
+        "type": "arith",
+        "answer": "2858",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 112,
+        "type": "arith",
+        "answer": "122",
+        "pred": "122",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "122"
+      },
+      {
+        "id": 113,
+        "type": "arith",
+        "answer": "1926",
+        "pred": "192",
+        "ok": false,
+        "n_calls": 1,
+        "raw": "192"
+      },
+      {
+        "id": 114,
+        "type": "arith",
+        "answer": "144",
+        "pred": "144",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "144"
+      },
+      {
+        "id": 115,
+        "type": "arith",
+        "answer": "2153",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 116,
+        "type": "arith",
+        "answer": "266",
+        "pred": "266",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "266"
+      },
+      {
+        "id": 117,
+        "type": "arith",
+        "answer": "-62",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 118,
+        "type": "arith",
+        "answer": "247",
+        "pred": "247",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "247"
+      },
+      {
+        "id": 119,
+        "type": "arith",
+        "answer": "12",
+        "pred": "12",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "12"
+      }
+    ],
+    "cot": [
+      {
+        "id": 0,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "甲是A，所有A都是B，所以甲是B；所有B都是C，所以甲是C。\n\n答案：是"
+      },
+      {
+        "id": 1,
+        "type": "logic",
+        "answer": "否",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 2,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "丙是A，A→B→C→D→E，因此丙是E。\n答案：是"
+      },
+      {
+        "id": 3,
+        "type": "logic",
+        "answer": "否",
+        "pred": "否",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "已知丁是A，且所有A都是B，只能推出丁是B。题目未给出A或B与C的关系，无法推出丁是C。\n\n答案：否"
+      },
+      {
+        "id": 4,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "甲是A；所有A都是B，所以甲是B；所有B都是C，所以甲是C；所有C都是D，所以甲是D。  \n答案：是"
+      },
+      {
+        "id": 5,
+        "type": "logic",
+        "answer": "否",
+        "pred": "否",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "由“乙是A”及所有A都是B、所有B都是C、所有C都是D，只能推出乙是D；前提未涉及E，无法推出乙是E。\n\n答案：否"
+      },
+      {
+        "id": 6,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "是"
+      },
+      {
+        "id": 7,
+        "type": "logic",
+        "answer": "否",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 8,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "甲是A；A⊆B；B⊆C；C⊆D；D⊆E，因此甲是E。\n\n答案：是"
+      },
+      {
+        "id": 9,
+        "type": "logic",
+        "answer": "否",
+        "pred": "否",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "已知乙是A，且所有A都是B，只能推出乙是B；前提没有关于C的信息，不能推出乙是C。\n\n答案：否"
+      },
+      {
+        "id": 10,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "丙是A；A都是B，所以丙是B；B都是C，所以丙是C；C都是D，所以丙是D。\n答案：是"
+      },
+      {
+        "id": 11,
+        "type": "logic",
+        "answer": "否",
+        "pred": "否",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "由条件只能推出：丁是A→B→C→D，无法推出与E的关系，因此不能回答“是”。\n\n答案：否"
+      },
+      {
+        "id": 12,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "答案：是"
+      },
+      {
+        "id": 13,
+        "type": "logic",
+        "answer": "否",
+        "pred": "否",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "推理：乙是A，且A⊆B⊆C，所以乙是C；但前提未涉及D，无法推出乙是D。\n答案：否"
+      },
+      {
+        "id": 14,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "丙是A；所有A都是B，所以丙是B；所有B都是C，所以丙是C；所有C都是D，所以丙是D；所有D都是E，所以丙是E。\n答案：是"
+      },
+      {
+        "id": 15,
+        "type": "logic",
+        "answer": "否",
+        "pred": null,
+        "ok": false,
+        "n_calls": 1,
+        "raw": ""
+      },
+      {
+        "id": 16,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "甲是A；所有A都是B，所以甲是B；所有B都是C，所以甲是C；所有C都是D，所以甲是D。\n\n答案：是"
+      },
+      {
+        "id": 17,
+        "type": "logic",
+        "answer": "否",
+        "pred": "否",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "已知乙是A，且A⊆B⊆C⊆D，只能推出乙是B、C、D；题干没有给出E与A/B/C/D的关系，因此不能推出乙是E。\n\n答案：否"
+      },
+      {
+        "id": 18,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "答案：是"
+      },
+      {
+        "id": 19,
+        "type": "logic",
+        "answer": "否",
+        "pred": "否",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "无法从已知条件推出丁与D的关系。  \n答案：否"
+      },
+      {
+        "id": 100,
+        "type": "arith",
+        "answer": "-14",
+        "pred": "-14",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "答案：-14"
+      },
+      {
+        "id": 101,
+        "type": "arith",
+        "answer": "230",
+        "pred": "230",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "答案：230"
+      },
+      {
+        "id": 102,
+        "type": "arith",
+        "answer": "5396",
+        "pred": "5396",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "答案：5396"
+      },
+      {
+        "id": 103,
+        "type": "arith",
+        "answer": "32",
+        "pred": "32",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "答案：32"
+      },
+      {
+        "id": 104,
+        "type": "arith",
+        "answer": "638",
+        "pred": "638",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "答案：638"
+      },
+      {
+        "id": 105,
+        "type": "arith",
+        "answer": "9092",
+        "pred": "9092",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "计算：\n99 × 92 = 9108\n9108 - 16 = 9092\n\n答案：9092"
+      },
+      {
+        "id": 106,
+        "type": "arith",
+        "answer": "6392",
+        "pred": "6392",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "答案：6392"
+      },
+      {
+        "id": 107,
+        "type": "arith",
+        "answer": "8397",
+        "pred": "8397",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "答案：8397"
+      },
+      {
+        "id": 108,
+        "type": "arith",
+        "answer": "97",
+        "pred": "97",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "答案：97"
+      },
+      {
+        "id": 109,
+        "type": "arith",
+        "answer": "566",
+        "pred": "566",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "答案：566"
+      },
+      {
+        "id": 110,
+        "type": "arith",
+        "answer": "18",
+        "pred": "18",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "答案：18"
+      },
+      {
+        "id": 111,
+        "type": "arith",
+        "answer": "2858",
+        "pred": "2858",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "答案：2858"
+      },
+      {
+        "id": 112,
+        "type": "arith",
+        "answer": "122",
+        "pred": "122",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "答案：122"
+      },
+      {
+        "id": 113,
+        "type": "arith",
+        "answer": "1926",
+        "pred": "1926",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "答案：1926"
+      },
+      {
+        "id": 114,
+        "type": "arith",
+        "answer": "144",
+        "pred": "144",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "答案：144"
+      },
+      {
+        "id": 115,
+        "type": "arith",
+        "answer": "2153",
+        "pred": "2153",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "答案：2153"
+      },
+      {
+        "id": 116,
+        "type": "arith",
+        "answer": "266",
+        "pred": "266",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "答案：266"
+      },
+      {
+        "id": 117,
+        "type": "arith",
+        "answer": "-62",
+        "pred": "-62",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "答案：-62"
+      },
+      {
+        "id": 118,
+        "type": "arith",
+        "answer": "247",
+        "pred": "247",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "答案：247"
+      },
+      {
+        "id": 119,
+        "type": "arith",
+        "answer": "12",
+        "pred": "12",
+        "ok": true,
+        "n_calls": 1,
+        "raw": "答案：12"
+      }
+    ],
+    "sc": [
+      {
+        "id": 0,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "甲是A，所有A都是B，所以甲是B；所有B都是C，所以甲是C。\n\n答案：是\n---\n甲是A；所有A都是B，所以甲是B；所有B都是C，所以甲是C。\n\n答案：是\n---\n答案：是"
+      },
+      {
+        "id": 1,
+        "type": "logic",
+        "answer": "否",
+        "pred": "否",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "\n---\n由“乙是A”“所有A都是B”“所有B都是C”只能推出乙是C，无法推出乙是D。\n\n答案：否\n---\n答案：否"
+      },
+      {
+        "id": 2,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "丙是A；所有A都是B，所以丙是B；所有B都是C，所以丙是C；所有C都是D，所以丙是D；所有D都是E，所以丙是E。\n\n答案：是\n---\n丙是A，所有A都是B，所有B都是C，所有C都是D，所有D都是E，因此丙是E。\n\n答案：是\n---\n答案：是"
+      },
+      {
+        "id": 3,
+        "type": "logic",
+        "answer": "否",
+        "pred": "否",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "\n---\n由“丁是A”和“所有A都是B”，只能推出“丁是B”，不能推出“丁是C”。\n\n答案：否\n---\n答案：否"
+      },
+      {
+        "id": 4,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "答案：是\n---\n甲是A，且A⊆B⊆C⊆D，所以甲是D。\n答案：是\n---\n"
+      },
+      {
+        "id": 5,
+        "type": "logic",
+        "answer": "否",
+        "pred": "否",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "已知乙是A，且 A⊆B⊆C⊆D，只能推出乙是B、C、D。题目没有给出与E有关的条件，因此不能推出乙是E。\n\n答案：否\n---\n乙是A，且A⊆B⊆C⊆D，只能推出乙是B、C、D。题干未给出E与A/B/C/D的关系，因此不能推出乙是E。\n\n答案：否\n---\n"
+      },
+      {
+        "id": 6,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "丙是A，所有A都是B，所有B都是C，因此丙是C。\n\n答案：是\n---\n\n---\n答案：是"
+      },
+      {
+        "id": 7,
+        "type": "logic",
+        "answer": "否",
+        "pred": "否",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "\n---\n无法从已知条件推出丁是D；只能推出丁是C。  \n答案：否\n---\n已知丁是A，且所有A都是B、所有B都是C，只能推出丁是B、丁是C。题目未给出D与A、B、C的关系，无法推出丁是D。\n\n答案：否"
+      },
+      {
+        "id": 8,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "答案：是\n---\n甲是A；A都是B，所以甲是B；B都是C，所以甲是C；C都是D，所以甲是D；D都是E，所以甲是E。\n\n答案：是\n---\n是"
+      },
+      {
+        "id": 9,
+        "type": "logic",
+        "answer": "否",
+        "pred": "否",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "答案：否\n---\n已知只能推出乙是B，不能推出乙是C。\n\n答案：否\n---\n已知乙是A，所有A都是B，只能推出乙是B；前提没有说明B与C的关系，无法推出乙是C。\n\n答案：否"
+      },
+      {
+        "id": 10,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "丙是A；A都是B；B都是C；C都是D。因此丙是D。\n答案：是\n---\n丙是A，且所有A都是B，所以丙是B；  \n所有B都是C，所以丙是C；  \n所有C都是D，所以丙是D。  \n答案：是\n---\n丙是A；A都是B；B都是C；C都是D。因此丙是D。\n\n答案：是"
+      },
+      {
+        "id": 11,
+        "type": "logic",
+        "answer": "否",
+        "pred": "否",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "由丁是A可推出丁是B、C、D，但题干未给出任何关于E的条件，无法推出丁是E，因此不能回答“是”。\n\n答案：否\n---\n丁是A，所以丁是B、C、D；但前提未说明D与E的关系，无法推出丁是E，因此答“否”。\n答案：否\n---\n已知丁是A，可推出丁是B、C、D，但无法推出丁是E。\n\n答案：否"
+      },
+      {
+        "id": 12,
+        "type": "logic",
+        "answer": "是",
+        "pred": null,
+        "ok": false,
+        "n_calls": 3,
+        "raw": "\n---\n\n---\n"
+      },
+      {
+        "id": 13,
+        "type": "logic",
+        "answer": "否",
+        "pred": "否",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "\n---\n答案：否\n---\n已知乙是A，且所有A都是B、所有B都是C，只能推出乙是C；题目没有给出D与A、B、C的关系，因此不能推出乙是D。按“是/否”作答，应选“否”。\n\n答案：否"
+      },
+      {
+        "id": 14,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "\n---\n丙是A；A都是B，所以丙是B；B都是C，所以丙是C；C都是D，所以丙是D；D都是E，所以丙是E。\n\n答案：是\n---\n是"
+      },
+      {
+        "id": 15,
+        "type": "logic",
+        "answer": "否",
+        "pred": "否",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "已知丁是A，所有A都是B，只能推出丁是B。题目未给出C与A、B的关系，因此不能推出丁是C；按“是否必然为C”判断为否。\n\n答案：否\n---\n\n---\n已知丁是A，所有A都是B，只能推出丁是B；题干没有给出任何关于C的信息，不能推出丁是C。\n\n答案：否"
+      },
+      {
+        "id": 16,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "\n---\n甲是A；A都是B，所以甲是B；B都是C，所以甲是C；C都是D，所以甲是D。\n答案：是\n---\n甲是A；A⊆B，所以甲是B；B⊆C，所以甲是C；C⊆D，所以甲是D。\n答案：是"
+      },
+      {
+        "id": 17,
+        "type": "logic",
+        "answer": "否",
+        "pred": "否",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "乙是A，且A→B→C→D，所以乙是D；但条件中未涉及E，不能推出乙是E。按题目二选一要求，答否。\n\n答案：否\n---\n乙是A，可推出乙是B、C、D；但无法推出乙是E。按“是/否”二选一，不能判定为“是”。\n\n答案：否\n---\n由“乙是A”依次可得乙是B、C、D，但无法推出乙是E。  \n答案：否"
+      },
+      {
+        "id": 18,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "丙是A；所有A都是B，所以丙是B；所有B都是C，所以丙是C。\n答案：是\n---\n丙是A；所有A都是B，所以丙是B；所有B都是C，所以丙是C。\n答案：是\n---\n答案：是"
+      },
+      {
+        "id": 19,
+        "type": "logic",
+        "answer": "否",
+        "pred": "否",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "已知丁是A，A⊆B，B⊆C，因此丁是B也是C；但没有任何前提说明D与A、B、C或丁的关系，无法推出丁是D。\n\n答案：否\n---\n\n---\n由“丁是A”和“所有A都是B”可得丁是B；再由“所有B都是C”可得丁是C。已知条件没有涉及C与D的关系，无法推出丁是D。\n\n答案：否"
+      },
+      {
+        "id": 100,
+        "type": "arith",
+        "answer": "-14",
+        "pred": "-14",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "答案：-14\n---\n答案：-14\n---\n答案：-14"
+      },
+      {
+        "id": 101,
+        "type": "arith",
+        "answer": "230",
+        "pred": "230",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "答案：230\n---\n答案：230\n---\n答案：230"
+      },
+      {
+        "id": 102,
+        "type": "arith",
+        "answer": "5396",
+        "pred": "5396",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "答案：5396\n---\n答案：5396\n---\n答案：5396"
+      },
+      {
+        "id": 103,
+        "type": "arith",
+        "answer": "32",
+        "pred": "32",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "答案：32\n---\n答案：32\n---\n答案：32"
+      },
+      {
+        "id": 104,
+        "type": "arith",
+        "answer": "638",
+        "pred": "638",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "答案：638\n---\n答案：638\n---\n答案：638"
+      },
+      {
+        "id": 105,
+        "type": "arith",
+        "answer": "9092",
+        "pred": "9092",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "答案：9092\n---\n答案：9092\n---\n答案：9092"
+      },
+      {
+        "id": 106,
+        "type": "arith",
+        "answer": "6392",
+        "pred": "6392",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "答案：6392\n---\n答案：6392\n---\n答案：6392"
+      },
+      {
+        "id": 107,
+        "type": "arith",
+        "answer": "8397",
+        "pred": "8397",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "89×94=8366  \n8366+31=8397  \n答案：8397\n---\n答案：8397\n---\n答案：8397"
+      },
+      {
+        "id": 108,
+        "type": "arith",
+        "answer": "97",
+        "pred": "97",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "答案：97\n---\n答案：97\n---\n答案：97"
+      },
+      {
+        "id": 109,
+        "type": "arith",
+        "answer": "566",
+        "pred": "566",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "答案：566\n---\n答案：566\n---\n答案：566"
+      },
+      {
+        "id": 110,
+        "type": "arith",
+        "answer": "18",
+        "pred": "18",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "答案：18\n---\n答案：18\n---\n答案：18"
+      },
+      {
+        "id": 111,
+        "type": "arith",
+        "answer": "2858",
+        "pred": "2858",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "答案：2858\n---\n答案：2858\n---\n36×77=2772，2772+86=2858。\n答案：2858"
+      },
+      {
+        "id": 112,
+        "type": "arith",
+        "answer": "122",
+        "pred": "122",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "答案：122\n---\n答案：122\n---\n答案：122"
+      },
+      {
+        "id": 113,
+        "type": "arith",
+        "answer": "1926",
+        "pred": "1926",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "答案：1926\n---\n答案：1926\n---\n答案：1926"
+      },
+      {
+        "id": 114,
+        "type": "arith",
+        "answer": "144",
+        "pred": "144",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "答案：144\n---\n答案：144\n---\n答案：144"
+      },
+      {
+        "id": 115,
+        "type": "arith",
+        "answer": "2153",
+        "pred": "2153",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "答案：2153\n---\n43×51=2193，2193−40=2153。\n\n答案：2153\n---\n答案：2153"
+      },
+      {
+        "id": 116,
+        "type": "arith",
+        "answer": "266",
+        "pred": "266",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "答案：266\n---\n答案：266\n---\n答案：266"
+      },
+      {
+        "id": 117,
+        "type": "arith",
+        "answer": "-62",
+        "pred": "-62",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "答案：-62\n---\n答案：-62\n---\n答案：-62"
+      },
+      {
+        "id": 118,
+        "type": "arith",
+        "answer": "247",
+        "pred": "247",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "答案：247\n---\n答案：247\n---\n答案：247"
+      },
+      {
+        "id": 119,
+        "type": "arith",
+        "answer": "12",
+        "pred": "12",
+        "ok": true,
+        "n_calls": 3,
+        "raw": "答案：12\n---\n答案：12\n---\n答案：12"
+      }
+    ],
+    "selfcheck": [
+      {
+        "id": 0,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "\n===自检===\n答案：是"
+      },
+      {
+        "id": 1,
+        "type": "logic",
+        "answer": "否",
+        "pred": null,
+        "ok": false,
+        "n_calls": 2,
+        "raw": "无法从已知条件推出乙是D；只能推出乙是A、B、C。  \n答案：否\n===自检===\n"
+      },
+      {
+        "id": 2,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "丙是A，A→B→C→D→E，所以丙是E。\n答案：是\n===自检===\n推理与答案均无误。\n\n答案：是"
+      },
+      {
+        "id": 3,
+        "type": "logic",
+        "answer": "否",
+        "pred": null,
+        "ok": false,
+        "n_calls": 2,
+        "raw": "\n===自检===\n"
+      },
+      {
+        "id": 4,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "甲是A；A⊆B，所以甲是B；B⊆C，所以甲是C；C⊆D，所以甲是D。\n\n答案：是\n===自检===\n推理与答案无误。\n\n答案：是"
+      },
+      {
+        "id": 5,
+        "type": "logic",
+        "answer": "否",
+        "pred": "否",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "由“乙是A”及“所有A都是B、所有B都是C、所有C都是D”，只能推出乙是B、C、D；题目未给出任何关于E的条件，不能推出乙是E。\n\n答案：否\n===自检===\n推理与答案无误：已知只能推出乙是B、C、D，不能推出乙是E。\n\n答案：否"
+      },
+      {
+        "id": 6,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "丙是A；所有A都是B，所以丙是B；所有B都是C，所以丙是C。\n答案：是\n===自检===\n推理无误。\n\n答案：是"
+      },
+      {
+        "id": 7,
+        "type": "logic",
+        "answer": "否",
+        "pred": null,
+        "ok": false,
+        "n_calls": 2,
+        "raw": "由“丁是A”且“所有A都是B”，得丁是B；由“所有B都是C”，得丁是C。已知条件不能推出丁是D。\n\n答案：否\n===自检===\n"
+      },
+      {
+        "id": 8,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "甲是A，A⊆B，B⊆C，C⊆D，D⊆E，所以甲是E。\n答案：是\n===自检===\n推理与答案均无误，甲是A，且A⊆B⊆C⊆D⊆E，所以甲是E。\n\n答案：是"
+      },
+      {
+        "id": 9,
+        "type": "logic",
+        "answer": "否",
+        "pred": "是",
+        "ok": false,
+        "n_calls": 2,
+        "raw": "\n===自检===\n无法确定。已知只能推出乙是B，不能推出乙与C的关系。\n\n答案：无法确定"
+      },
+      {
+        "id": 10,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "\n===自检===\n答案：是"
+      },
+      {
+        "id": 11,
+        "type": "logic",
+        "answer": "否",
+        "pred": "否",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "已知只能推出：丁是A→B→C→D，但没有信息表明D与E的关系，因此不能推出丁是E。\n答案：否\n===自检===\n推理无误：已知仅能推出丁是D，无法确定丁是否为E。最后一行输出“答案：否”。\n\n答案：否"
+      },
+      {
+        "id": 12,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "甲是A；所有A都是B，所以甲是B；所有B都是C，所以甲是C。\n答案：是\n===自检===\n推理与答案均无误。\n\n答案：是"
+      },
+      {
+        "id": 13,
+        "type": "logic",
+        "answer": "否",
+        "pred": "否",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "乙是A；所有A都是B，所以乙是B；所有B都是C，所以乙是C。前提未涉及D，不能推出乙是D。\n\n答案：否\n===自检===\n推理无误。前提只能推出乙是A、B、C，未涉及D，不能推出乙是D。\n\n答案：否"
+      },
+      {
+        "id": 14,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "丙是A；A⊆B；B⊆C；C⊆D；D⊆E，因此丙是E。\n\n答案：是\n===自检===\n推理与答案无误。\n\n答案：是"
+      },
+      {
+        "id": 15,
+        "type": "logic",
+        "answer": "否",
+        "pred": "否",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "\n===自检===\n答案：否"
+      },
+      {
+        "id": 16,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "答案：是\n===自检===\n推理无误。甲是A，且所有A都是B，所有B都是C，所有C都是D，因此甲是D。\n\n答案：是"
+      },
+      {
+        "id": 17,
+        "type": "logic",
+        "answer": "否",
+        "pred": null,
+        "ok": false,
+        "n_calls": 2,
+        "raw": "乙是A，且A包含于B、C、D，但没有任何关于E的条件，无法推出乙是E。因此不能回答“是”。\n\n答案：否\n===自检===\n"
+      },
+      {
+        "id": 18,
+        "type": "logic",
+        "answer": "是",
+        "pred": "是",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "丙是A；所有A都是B，所以丙是B；所有B都是C，所以丙是C。\n\n答案：是\n===自检===\n推理无误。\n答案：是"
+      },
+      {
+        "id": 19,
+        "type": "logic",
+        "answer": "否",
+        "pred": "否",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "丁是A；所有A都是B，所以丁是B；所有B都是C，所以丁是C。没有条件表明丁是D，无法推出丁是D。\n答案：否\n===自检===\n推理无误：由条件只能推出丁是C，不能推出丁是D；按题目二选一要求，应答“否”。\n\n答案：否"
+      },
+      {
+        "id": 100,
+        "type": "arith",
+        "answer": "-14",
+        "pred": "-14",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "答案：-14\n===自检===\n答案：-14"
+      },
+      {
+        "id": 101,
+        "type": "arith",
+        "answer": "230",
+        "pred": "230",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "答案：230\n===自检===\n答案：230"
+      },
+      {
+        "id": 102,
+        "type": "arith",
+        "answer": "5396",
+        "pred": "5396",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "答案：5396\n===自检===\n答案：5396"
+      },
+      {
+        "id": 103,
+        "type": "arith",
+        "answer": "32",
+        "pred": "32",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "答案：32\n===自检===\n无误。\n\n答案：32"
+      },
+      {
+        "id": 104,
+        "type": "arith",
+        "answer": "638",
+        "pred": "638",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "答案：638\n===自检===\n答案：638"
+      },
+      {
+        "id": 105,
+        "type": "arith",
+        "answer": "9092",
+        "pred": "9092",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "答案：9092\n===自检===\n计算无误。\n答案：9092"
+      },
+      {
+        "id": 106,
+        "type": "arith",
+        "answer": "6392",
+        "pred": "6392",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "答案：6392\n===自检===\n无误。\n\n答案：6392"
+      },
+      {
+        "id": 107,
+        "type": "arith",
+        "answer": "8397",
+        "pred": "8397",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "答案：8397\n===自检===\n答案：8397"
+      },
+      {
+        "id": 108,
+        "type": "arith",
+        "answer": "97",
+        "pred": "97",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "答案：97\n===自检===\n无误。\n\n答案：97"
+      },
+      {
+        "id": 109,
+        "type": "arith",
+        "answer": "566",
+        "pred": "566",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "答案：566\n===自检===\n计算无误：15×35=525，525+41=566。\n\n答案：566"
+      },
+      {
+        "id": 110,
+        "type": "arith",
+        "answer": "18",
+        "pred": "18",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "答案：18\n===自检===\n答案：18"
+      },
+      {
+        "id": 111,
+        "type": "arith",
+        "answer": "2858",
+        "pred": "2858",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "答案：2858\n===自检===\n答案：2858"
+      },
+      {
+        "id": 112,
+        "type": "arith",
+        "answer": "122",
+        "pred": "122",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "答案：122\n===自检===\n无误。\n\n答案：122"
+      },
+      {
+        "id": 113,
+        "type": "arith",
+        "answer": "1926",
+        "pred": "1926",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "答案：1926\n===自检===\n答案：1926"
+      },
+      {
+        "id": 114,
+        "type": "arith",
+        "answer": "144",
+        "pred": "144",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "答案：144\n===自检===\n无误，63+81=144。\n\n答案：144"
+      },
+      {
+        "id": 115,
+        "type": "arith",
+        "answer": "2153",
+        "pred": "2153",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "答案：2153\n===自检===\n无误。\n\n答案：2153"
+      },
+      {
+        "id": 116,
+        "type": "arith",
+        "answer": "266",
+        "pred": "266",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "答案：266\n===自检===\n答案：266"
+      },
+      {
+        "id": 117,
+        "type": "arith",
+        "answer": "-62",
+        "pred": "-62",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "答案：-62\n===自检===\n计算无误：24-62-24 = -62。\n\n答案：-62"
+      },
+      {
+        "id": 118,
+        "type": "arith",
+        "answer": "247",
+        "pred": "247",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "答案：247\n===自检===\n答案：247"
+      },
+      {
+        "id": 119,
+        "type": "arith",
+        "answer": "12",
+        "pred": "12",
+        "ok": true,
+        "n_calls": 2,
+        "raw": "答案：12\n===自检===\n无误。  \n答案：12"
+      }
+    ]
+  }
+}
