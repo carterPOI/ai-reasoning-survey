@@ -13,6 +13,10 @@ USAGE = {'calls': 0, 'prompt_tokens': 0, 'completion_tokens': 0}
 
 
 def _key():
+    """密钥优先从环境变量读取，其次读本机 Agent 的授权文件。密钥不会写入仓库。"""
+    k = os.environ.get('DEEPSEEK_API_KEY')
+    if k:
+        return k
     return json.load(open(AUTH))['deepseek']['key']
 
 
