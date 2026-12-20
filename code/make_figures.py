@@ -33,38 +33,45 @@ def load(name):
 
 
 def fig1_timeline():
-    fig, ax = plt.subplots(figsize=(12, 5))
-    ax.set_xlim(1955, 2030)
-    ax.set_ylim(0, 10)
+    fig, ax = plt.subplots(figsize=(14, 6))
+    ax.set_xlim(0, 5)
+    ax.set_ylim(0, 3.6)
     ax.axis('off')
     stages = [
-        (1956, 1975, '符号推理', '逻辑理论家\n归结原理\n专家系统', '#4C72B0'),
-        (1986, 2016, '神经推理', '反向传播\n循环网络\n注意力机制', '#55A868'),
-        (2017, 2022.6, '预训练与提示', 'Transformer\n预训练大模型\n提示学习', '#C44E52'),
-        (2022.7, 2025.5, '大模型推理', '思维链\n自一致投票\n自我检验', '#8172B3'),
-        (2023, 2026.2, '检索增强与\n幻觉抑制', '检索增强生成\n引用核查\n过程奖励', '#CC8B3C'),
+        ('1956—1985', '符号推理', '逻辑理论机 / 归结原理 / 专家系统', '#4C72B0'),
+        ('1986—2016', '神经推理', '反向传播 / 循环网络 / 注意力机制', '#55A868'),
+        ('2017—2022', '预训练与提示', 'Transformer / 预训练大模型 / 提示学习', '#C44E52'),
+        ('2022—2023', '大模型推理', '思维链 / 自一致投票 / 自我检验', '#8172B3'),
+        ('2023—至今', '检索增强与幻觉抑制', '检索增强生成 / 引用核查 / 过程奖励', '#CC8B3C'),
     ]
-    for i, (x0, x1, name, items, c) in enumerate(stages):
-        y = 7.2 - i * 1.35
-        ax.add_patch(FancyBboxPatch((x0, y - 0.45), x1 - x0, 0.9,
-                                    boxstyle='round,pad=0.15', fc=c, alpha=0.82, ec='none'))
-        ax.text((x0 + x1) / 2, y + 0.16, name, ha='center', va='center',
-                color='white', fontsize=11, fontweight='bold')
-        ax.text((x0 + x1) / 2, y - 0.2, items.replace('\n', ' / '), ha='center', va='center',
-                color='white', fontsize=8)
-    ax.annotate('', xy=(2027, 0.55), xytext=(1955, 0.55),
+    for i, (span, name, items, c) in enumerate(stages):
+        x = i + 0.06
+        ax.add_patch(FancyBboxPatch((x, 1.05), 0.88, 1.75,
+                                    boxstyle='round,pad=0.03', fc=c, alpha=0.9, ec='none'))
+        ax.text(x + 0.44, 2.62, span, ha='center', va='center', color='white',
+                fontsize=11, alpha=0.9)
+        ax.text(x + 0.44, 2.22, name, ha='center', va='center', color='white',
+                fontsize=12, fontweight='bold')
+        for j, kw in enumerate(items.split(' / ')):
+            ax.text(x + 0.44, 1.86 - j * 0.25, kw, ha='center', va='center',
+                    color='white', fontsize=9.5)
+        if i:
+            ax.annotate('', xy=(x - 0.005, 1.92), xytext=(x - 0.075, 1.92),
+                        arrowprops=dict(arrowstyle='->', lw=1.6, color='#475569'))
+    ax.annotate('', xy=(4.98, 0.65), xytext=(0.1, 0.65),
                 arrowprops=dict(arrowstyle='->', lw=1.6, color='#555'))
-    ax.text(1991, 0.2, '时间（年）', ha='center', fontsize=9, color='#555')
-    ax.text(1991, 9.4, '图1  "符号推理—神经推理—大模型推理—检索增强与幻觉抑制" 技术演进脉络',
-            ha='center', fontsize=12, fontweight='bold')
+    ax.text(2.5, 0.35, '技术演进方向（示意，非严格按年份比例）',
+            ha='center', fontsize=10, color='#555')
+    ax.text(2.5, 3.15, '图1  "符号推理—神经推理—大模型推理—检索增强与幻觉抑制" 技术演进脉络',
+            ha='center', fontsize=13, fontweight='bold')
     fig.tight_layout()
     fig.savefig(os.path.join(FIG, 'fig1_timeline.png'), dpi=200)
     plt.close(fig)
 
 
 def fig2_framework():
-    fig, ax = plt.subplots(figsize=(11, 7))
-    ax.set_xlim(0, 10)
+    fig, ax = plt.subplots(figsize=(15, 8))
+    ax.set_xlim(0.2, 12.0)
     ax.set_ylim(0, 10)
     ax.axis('off')
     rows = [
@@ -80,27 +87,27 @@ def fig2_framework():
          '思维链、自一致投票\n自我检验', '检索增强生成、引用核查\n自反思检索'),
     ]
     cols = ['符号推理', '神经推理', '大模型推理', '检索增强']
-    cx = [2.1, 4.6, 7.1, 9.6]
+    cx = [2.35, 5.15, 7.95, 10.55]
     top = 8.4
-    ax.text(5, 9.6, '图2  统一分类框架：四个维度看四代推理技术', ha='center',
-            fontsize=12, fontweight='bold')
+    ax.text(6.1, 9.6, '图2  统一分类框架：四个维度看四代推理技术', ha='center',
+            fontsize=14, fontweight='bold')
     for j, (name, x) in enumerate(zip(cols, cx)):
-        ax.add_patch(FancyBboxPatch((x - 1.1, top - 0.7), 2.2, 0.75,
+        ax.add_patch(FancyBboxPatch((x - 1.15, top - 0.7), 2.3, 0.75,
                                     boxstyle='round,pad=0.12', fc='#37474F', ec='none'))
         ax.text(x, top - 0.32, name, ha='center', va='center', color='white',
-                fontsize=10, fontweight='bold')
+                fontsize=11, fontweight='bold')
     rh = 1.42
     for i, row in enumerate(rows):
         y = top - 1.1 - i * rh
-        ax.add_patch(FancyBboxPatch((0.55, y - rh + 0.25), 1.35, rh - 0.35,
+        ax.add_patch(FancyBboxPatch((0.35, y - rh + 0.25), 1.38, rh - 0.35,
                                     boxstyle='round,pad=0.08', fc='#ECEFF1', ec='none'))
-        ax.text(1.22, y - rh / 2 + 0.28, row[0], ha='center', va='center',
-                fontsize=9.5, fontweight='bold', color='#263238')
+        ax.text(1.04, y - rh / 2 + 0.28, row[0], ha='center', va='center',
+                fontsize=10, fontweight='bold', color='#263238')
         for j, txt in enumerate(row[1:]):
             fc = '#E3F2FD' if i % 2 == 0 else '#F1F8E9'
-            ax.add_patch(FancyBboxPatch((cx[j] - 1.15, y - rh + 0.25), 2.3, rh - 0.35,
+            ax.add_patch(FancyBboxPatch((cx[j] - 1.2, y - rh + 0.25), 2.4, rh - 0.35,
                                         boxstyle='round,pad=0.08', fc=fc, ec='none'))
-            ax.text(cx[j], y - rh / 2 + 0.28, txt, ha='center', va='center', fontsize=8.2)
+            ax.text(cx[j], y - rh / 2 + 0.28, txt, ha='center', va='center', fontsize=8.6)
     fig.tight_layout()
     fig.savefig(os.path.join(FIG, 'fig2_framework.png'), dpi=200)
     plt.close(fig)
